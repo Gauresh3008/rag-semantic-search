@@ -46,7 +46,7 @@ scores = []
 
 
 #Compring question with documents
-for document in documents:
+for vector in document_vector:
   score = cosine_similarity(
     question_vector,
     vector
